@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>project 101</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Changa:wght@200..800&family=Dancing+Script:wght@400..700&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Changa:wght@200..800&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Dancing+Script:wght@400..700&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <style>
+    body{
+      background-color: #5F8670;
+    }
+    h1{
+      text-align: center;
+      font-size: 50px;
+      color: #820300;
+       font-family: "Cormorant", serif; 
+    }
+    img{
+      display: block;
+      margin: 0 auto;
+      border-radius: 20px;
+    }
+    h2{
+      border: 3px solid;
+      border-color: #FF9800;
+      padding: 35px;
+      text-align: center;
+      font-size: 30px;
+      font-family: "Cormorant", serif;
+       color: #820300;
+       font-weight: bolder;
+       border-radius: 30px;
+    }
+    p{
+        font-family: "Cormorant", serif;
+       font-size: 28px;
+       color: #820300;
+       font-weight: bolder;
+    }
+    a{
+      text-decoration: none;
+      font-size: 20px;
+      color: #FF9800;
+       font-family: "Cormorant", serif;
+    }
+    a:hover{
+      color:#820300;
+    }
+    button{
+      display: block;
+      margin: 0 auto;
+      font-size: 28px;
+      padding: 20px 35px;
+      border-radius: 50px 50px;
+      color: #820300;
+      background-color: #FFF;
+      border-color: #FFF;
+      box-shadow: 0, 0, 0, 0.3;
+      transition: 200ms ease-in-out;
+      
+    }
+    button:hover{
+      background-color: #820300;
+      color: #FF9800;
+      border-color: #820300;
+    }
+    div{
+      font-size: 20px;
+      color: #820300;
+       font-family: "Cormorant", serif;
+    }
+
+  </style>
+</head>
+<body>
+  <h1>
+    I love cake...😋
+  </h1>
+  <h2>
+    Especially when I have it with a glass of milk🥛
+  </h2>
+  <img src=" https://img.freepik.com/premium-photo/cake-with-flowers-it-is-decorated-with-flowers-flowers_804007-54883.jpg?ga=GA1.1.239488317.1731592108&semt=ais_hybrid" alt=" cake" width=" 550px" />
+  <p>
+   Cake is frequently served as a celebratory dish at formal events like birthdays, anniversaries, and weddings. Numerous cake recipes exist; some are centuries old, some are rich and intricate, and some resemble bread. Cake making is no longer a difficult process; although it used to require a lot of work, especially when it came to whisking egg foams, baking tools and instructions have been made simpler so that even the most inexperienced cooks can make a cake.So why not have a slice or two, it will be the best thing you've ever made. 
+  </p>
+    <a href="https://en.wikipedia.org/wiki/Cake" wikipedia >Learn more on wikipedia</a>
+    <br/>
+  <button >
+    Buy here!!!
+  </button>
+  <div>
+    This page was build by 
+    <a href="" > Tshepang Tontjane</a>
+  </div>
+  <script>
+  function buy() {
+    let name = prompt (" What is your name?");
+    let email = prompt (" What is your email?");
+    let emoji = prompt (" Which emoji do you like?");
+    alert (" Hi" + 
+    " " + 
+    name + 
+    " " + 
+    "sit back and enjoy your cake" + 
+    " " + 
+    emoji);
+    }
+    let buyButton = document.querySelector(" button");
+    buyButton.addEventListener("click", buy);
+  </script>
+</body>
+</html>
